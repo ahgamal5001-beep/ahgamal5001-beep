@@ -2,6 +2,8 @@
 
 **Front-end developer** building web interfaces with React and JavaScript. Based in Riyadh, Saudi Arabia.
 
+**[Portfolio → ahgamal5001-beep.github.io](https://ahgamal5001-beep.github.io/)** — the two live projects below with real screenshots, plus the CV.
+
 I like the part where a page starts behaving like an app: routing, state, sliders, and data coming in from an API. Right now I am looking for a junior front-end role where I can keep doing that on a real product.
 
 ---
