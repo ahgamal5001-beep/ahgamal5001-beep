@@ -14,9 +14,11 @@ A storefront homepage for a tech shop: hero banner slider, category navigation w
 
 `React 19` `Vite` `React Router` `Swiper`
 
-### [SalvaMedic](https://github.com/ahgamal5001-beep/SalvaMedic)
+### [SalvaMedic](https://github.com/ahgamal5001-beep/SalvaMedic) · [live demo](https://ahgamal5001-beep.github.io/SalvaMedic-demo/)
 
 My graduation project. A clinic consultation system with separate patient, doctor and admin areas: appointment booking with doctor and time-slot selection, medical records per patient, and an AI symptom assistant that answers in Egyptian Arabic.
+
+The demo is a static build of the same screens with sample data — GitHub Pages cannot run PHP — so you can click through the booking flow and both dashboards without a database.
 
 `PHP` `MySQL` `JavaScript` `HTML` `CSS`
 
